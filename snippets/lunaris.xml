@@ -63,6 +63,7 @@
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="lunaris" />
   <remove-project name="platform/external/tensorflow" />
   <project path="external/tensorflow" name="external_tensorflow" remote="lunaris" />
+  <remove-project name="platform/external/zlib" />
   <project path="external/zlib-ng" name="external_zlib-ng" remote="lunaris" />
   <project path="depth_models" name="depth_models" remote="lunaris" />
   <project path="system/config" name="system_config" remote="lunaris" />
