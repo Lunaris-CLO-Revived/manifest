@@ -23,9 +23,14 @@
 
   <!-- AOSPA -->
   <remote  name="aospa"
-           fetch=".."
+           fetch="https://github.com/AOSPA"
            review="gerrit-ssh.aospa.co"
            revision="calcite"/>
+
+  <!-- Lunaris-CLO-Revived -->
+  <remote  name="lunaris"
+           fetch=".."
+           revision="17" />
 
   <remote  name="bitbucket"
            fetch="https://bitbucket.org"
@@ -50,6 +55,7 @@
 
   <include name="aosp.xml"/>
   <include name="aospa.xml"/>
+  <include name="snippets/lunaris.xml"/>
   <include name="obsolete.xml"/>
 
 </manifest>
