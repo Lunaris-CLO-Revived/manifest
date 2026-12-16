@@ -3,110 +3,109 @@
 
   <!-- CLO platform repositories modified for Lunaris-CLO-Revived -->
   <remove-project name="platform/art" />
-  <project path="art" name="art" remote="lunaris" />
+  <project path="art" name="android_art" remote="lunaris" />
   <remove-project name="platform/libcore" />
-  <project path="libcore" name="libcore" remote="lunaris" />
+  <project path="libcore" name="android_libcore" remote="lunaris" />
   <remove-project name="platform/build/release" />
-  <project path="build/release" name="build_release" remote="lunaris" />
+  <project path="build/release" name="android_build_release" remote="lunaris" />
   <remove-project name="platform/frameworks/libs/systemui" />
-  <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" remote="lunaris" />
+  <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="lunaris" />
   <remove-project name="platform/frameworks/opt/telephony" />
-  <project path="frameworks/opt/telephony" name="frameworks_opt_telephony" remote="lunaris" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="lunaris" />
   <remove-project name="platform/frameworks/opt/net/wifi" />
-  <project path="frameworks/opt/net/wifi" name="frameworks_opt_net_wifi" remote="lunaris" />
+  <project path="frameworks/opt/net/wifi" name="android_frameworks_opt_net_wifi" remote="lunaris" />
   <remove-project name="platform/system/sepolicy" />
-  <project path="system/sepolicy" name="system_sepolicy" remote="lunaris" />
+  <project path="system/sepolicy" name="android_system_sepolicy" remote="lunaris" />
   <remove-project name="platform/system/security" />
-  <project path="system/security" name="system_security" remote="lunaris" />
+  <project path="system/security" name="android_system_security" remote="lunaris" />
   <remove-project name="platform/system/vold" />
-  <project path="system/vold" name="system_vold" remote="lunaris" />
+  <project path="system/vold" name="android_system_vold" remote="lunaris" />
   <remove-project name="platform/system/memory/libmeminfo" />
-  <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" remote="lunaris" />
+  <project path="system/memory/libmeminfo" name="android_system_memory_libmeminfo" remote="lunaris" />
   <remove-project name="platform/system/netd" />
-  <project path="system/netd" name="system_netd" remote="lunaris" />
+  <project path="system/netd" name="android_system_netd" remote="lunaris" />
   <remove-project name="platform/packages/modules/Wifi" />
-  <project path="packages/modules/Wifi" name="packages_modules_Wifi" remote="lunaris" />
+  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="lunaris" />
   <remove-project name="platform/packages/modules/Permission" />
-  <project path="packages/modules/Permission" name="packages_modules_Permission" remote="lunaris" />
+  <project path="packages/modules/Permission" name="android_packages_modules_Permission" remote="lunaris" />
   <remove-project name="platform/packages/modules/StatsD" />
-  <project path="packages/modules/StatsD" name="packages_modules_StatsD" remote="lunaris" />
+  <project path="packages/modules/StatsD" name="android_packages_modules_StatsD" remote="lunaris" />
   <remove-project name="platform/packages/services/Telephony" />
-  <project path="packages/services/Telephony" name="packages_services_Telephony" remote="lunaris" />
+  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="lunaris" />
   <remove-project name="platform/packages/providers/MediaProvider" />
-  <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" remote="lunaris" />
+  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="lunaris" />
   <remove-project name="platform/external/bouncycastle" />
-  <project path="external/bouncycastle" name="external_bouncycastle" remote="lunaris" />
+  <project path="external/bouncycastle" name="android_external_bouncycastle" remote="lunaris" />
   <remove-project name="platform/external/dng_sdk" />
-  <project path="external/dng_sdk" name="external_dng_sdk" remote="lunaris" />
+  <project path="external/dng_sdk" name="android_external_dng_sdk" remote="lunaris" />
   <remove-project name="platform/external/libjpeg-turbo" />
-  <project path="external/libjpeg-turbo" name="external_libjpeg-turbo" remote="lunaris" />
+  <project path="external/libjpeg-turbo" name="android_external_libjpeg-turbo" remote="lunaris" />
   <remove-project name="platform/external/lz4" />
-  <project path="external/lz4" name="external_lz4" remote="lunaris" />
+  <project path="external/lz4" name="android_external_lz4" remote="lunaris" />
   <remove-project name="platform/external/pthreadpool" />
-  <project path="external/pthreadpool" name="external_pthreadpool" remote="lunaris" />
+  <project path="external/pthreadpool" name="android_external_pthreadpool" remote="lunaris" />
   <remove-project name="platform/external/rust/crates/openssl" />
-  <project path="external/rust/crates/openssl" name="external_rust_crates_openssl" remote="lunaris" />
+  <project path="external/rust/crates/openssl" name="android_external_rust_crates_openssl" remote="lunaris" />
   <remove-project name="platform/external/scudo" />
-  <project path="external/scudo" name="external_scudo" remote="lunaris" />
+  <project path="external/scudo" name="android_external_scudo" remote="lunaris" />
   <remove-project name="platform/external/skia" />
-  <project path="external/skia" name="external_skia" remote="lunaris" />
+  <project path="external/skia" name="android_external_skia" remote="lunaris" />
   <remove-project name="platform/external/sqlite" />
-  <project path="external/sqlite" name="external_sqlite" remote="lunaris" />
+  <project path="external/sqlite" name="android_external_sqlite" remote="lunaris" />
   <remove-project name="platform/external/zstd" />
-  <project path="external/zstd" name="external_zstd" remote="lunaris" />
+  <project path="external/zstd" name="android_external_zstd" remote="lunaris" />
 
   <!-- Lunaris-AOSP features, SDKs, applications, and vendor additions -->
   <project path="axion-sdk" name="axion-sdk" remote="lunaris" />
   <project path="lineage-sdk" name="lineage-sdk" remote="lunaris" />
-  <project path="hardware/lineage/interfaces" name="hardware_lineage_interfaces" remote="lunaris" />
-  <project path="device/lineage/sepolicy" name="device_lineage_sepolicy" remote="lunaris" />
-  <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="lunaris" />
+  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="lunaris" />
+  <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lunaris" />
+  <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="lunaris-aosp" />
   <remove-project name="platform/external/tensorflow" />
   <project path="external/tensorflow" name="external_tensorflow" remote="lunaris" />
   <remove-project name="platform/external/zlib" />
-  <project path="external/zlib-ng" name="external_zlib-ng" remote="lunaris" />
+  <project path="external/zlib-ng" name="android_external_zlib-ng" remote="lunaris" />
   <project path="depth_models" name="depth_models" remote="lunaris" />
-  <project path="system/config" name="system_config" remote="lunaris" />
-  <project path="packages/apps/Singularity" name="packages_apps_Singularity" remote="lunaris" />
-  <project path="packages/apps/LockStyles" name="packages_apps_LockStyles" remote="lunaris" />
-  <project path="packages/apps/LunarisMonet" name="packages_apps_LunarisMonet" remote="lunaris" />
-  <project path="packages/apps/AxThemeStore" name="packages_apps_AxThemeStore" remote="lunaris" />
-  <project path="packages/apps/AppLocker" name="packages_apps_AppLocker" remote="lunaris" />
-  <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" remote="lunaris" />
-  <project path="packages/apps/OptimizationEngine" name="packages_apps_OptimizationEngine" remote="lunaris" />
-  <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="lunaris" />
-  <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="lunaris" />
-  <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="lunaris" />
-  <project path="packages/apps/Updater" name="packages_apps_Updater" remote="lunaris" />
+  <project path="system/config" name="android_system_config" remote="lunaris" />
+  <project path="packages/apps/Singularity" name="android_packages_apps_Singularity" remote="lunaris" />
+  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="lunaris" />
+  <project path="packages/apps/LunarisMonet" name="android_packages_apps_LunarisMonet" remote="lunaris" />
+  <project path="packages/apps/AxThemeStore" name="android_packages_apps_AxThemeStore" remote="lunaris" />
+  <project path="packages/apps/AppLocker" name="packages_apps_AppLocker" remote="lunaris-aosp" />
+  <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="lunaris" />
+  <project path="packages/apps/OptimizationEngine" name="packages_apps_OptimizationEngine" remote="lunaris-aosp" />
+  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="lunaris" />
+  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="lunaris" />
+  <project path="packages/apps/OmniStyle" name="android_packages_apps_OmniStyle" remote="lunaris" />
+  <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="lunaris" />
   <project path="packages/apps/BtHelper" name="packages_apps_BtHelper" remote="lunaris" />
-  <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="lunaris" />
-  <project path="packages/apps/Matlog" name="packages_apps_Matlog" remote="lunaris" />
+  <project path="packages/apps/ColumbusService" name="android_packages_apps_ColumbusService" remote="lunaris" />
+  <project path="packages/apps/Matlog" name="packages_apps_Matlog" remote="lunaris-aosp" />
   <remove-project name="platform/packages/apps/Contacts" />
-  <project path="packages/apps/Contacts" name="packages_apps_Contacts" remote="lunaris" />
+  <project path="packages/apps/Contacts" name="packages_apps_Contacts" remote="lunaris-aosp" />
   <remove-project name="platform/packages/apps/DeskClock" />
-  <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" remote="lunaris" />
+  <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" remote="lunaris-aosp" />
   <remove-project name="platform/packages/apps/Dialer" />
-  <project path="packages/apps/Dialer" name="packages_apps_Dialer" remote="lunaris" />
+  <project path="packages/apps/Dialer" name="android_packages_apps_Dialer" remote="lunaris" />
   <remove-project name="platform/packages/apps/DocumentsUI" />
-  <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" remote="lunaris" />
+  <project path="packages/apps/DocumentsUI" name="android_packages_apps_DocumentsUI" remote="lunaris" />
   <remove-project name="platform/packages/apps/Messaging" />
-  <project path="packages/apps/Messaging" name="packages_apps_Messaging" remote="lunaris" />
+  <project path="packages/apps/Messaging" name="android_packages_apps_Messaging" remote="lunaris" />
   <remove-project name="platform/packages/apps/SettingsIntelligence" />
-  <project path="packages/apps/SettingsIntelligence" name="packages_apps_SettingsIntelligence" remote="lunaris" />
-  <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="lunaris" />
-  <project path="packages/apps/LineageParts" name="packages_apps_LineageParts" remote="lunaris" />
+  <project path="packages/apps/SettingsIntelligence" name="android_packages_apps_SettingsIntelligence" remote="lunaris" />
+  <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="lunaris-aosp" />
+  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="lunaris" />
   <remove-project name="platform/packages/inputmethods/LatinIME" />
-  <project path="packages/inputmethods/LatinIME" name="packages_inputmethods_LatinIME" remote="lunaris" />
-  <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="lunaris" />
-  <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="lunaris" />
+  <project path="packages/inputmethods/LatinIME" name="android_packages_inputmethods_LatinIME" remote="lunaris" />
+  <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="lunaris-aosp" />
+  <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="lunaris-aosp" />
   <remove-project name="platform/packages/services/DeviceAsWebcam" />
-  <project path="packages/services/DeviceAsWebcam" name="packages_services_DeviceAsWebcam" remote="lunaris" />
-  <project path="vendor/extras" name="vendor_extras" remote="lunaris" />
-  <project path="vendor/prebuilts" name="vendor_prebuilts" remote="lunaris" />
-  <project path="vendor/certification" name="vendor_certification" remote="lunaris" />
-  <project path="vendor/bcr" name="vendor_bcr" remote="lunaris" />
-  <project path="vendor/fontbox" name="vendor_fontbox" remote="lunaris" />
-  <project path="vendor/google/overlays/ThemeIcons" name="vendor_google_overlays_ThemeIcons" remote="lunaris" />
-  <project path="vendor/pixel-style" name="vendor_pixel-style" remote="lunaris" />
-  <project path="packages/apps/Aperture" name="packages_apps_Aperture" remote="lunaris" />
+  <project path="packages/services/DeviceAsWebcam" name="android_packages_services_DeviceAsWebcam" remote="lunaris" />
+  <project path="vendor/extras" name="android_vendor_extras" remote="lunaris" />
+  <project path="vendor/prebuilts" name="vendor_prebuilts" remote="lunaris-aosp" />
+  <project path="vendor/certification" name="vendor_certification" remote="lunaris-aosp" />
+  <project path="vendor/bcr" name="vendor_bcr" remote="lunaris-aosp" />
+  <project path="vendor/google/overlays/ThemeIcons" name="vendor_google_overlays_ThemeIcons" remote="lunaris-aosp" />
+  <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="lunaris" />
+  <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="lunaris" />
 </manifest>

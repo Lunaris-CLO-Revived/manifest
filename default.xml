@@ -32,6 +32,11 @@
            fetch="https://github.com/Lunaris-CLO-Revived"
            revision="17" />
 
+  <!-- Lunaris-AOSP -->
+  <remote  name="lunaris-aosp"
+           fetch="https://github.com/Lunaris-AOSP"
+           revision="16.2" />
+
   <remote  name="bitbucket"
            fetch="https://bitbucket.org"
            revision="calcite" />
