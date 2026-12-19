@@ -78,6 +78,7 @@
   <project path="packages/apps/ParanoidDoze" name="android_packages_apps_ParanoidDoze" remote="aospa" />
   <project path="packages/apps/ParanoidPapers" name="android_packages_apps_ParanoidPapers" remote="aospa" />
   <project path="packages/apps/ParanoidSense" name="android_packages_apps_ParanoidSense" remote="lunaris" />
+  <project path="packages/apps/ParanoidSettings" name="android_packages_apps_ParanoidSettings" remote="lunaris" />
   <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="aospa" />
 
   <!-- Packages -->
