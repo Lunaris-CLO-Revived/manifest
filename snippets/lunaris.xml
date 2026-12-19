@@ -61,6 +61,9 @@
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="lunaris" />
   <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lunaris" />
   <project path="external/FadingEdgeLayout" name="android_external_FadingEdgeLayout" remote="lunaris" />
+  <project path="external/json-c" name="LineageOS/android_external_json-c" remote="github" revision="lineage-24.0" />
+  <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="github" revision="lineage-24.0" />
+  <project path="external/tinyxml" name="platform/external/tinyxml" groups="pdk" remote="aosp" revision="refs/tags/android-11.0.0_r46" />
   <remove-project name="platform/external/tensorflow" />
   <project path="external/tensorflow" name="external_tensorflow" remote="lunaris" />
   <remove-project name="platform/external/zlib" />
