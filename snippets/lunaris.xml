@@ -40,6 +40,8 @@
   <project path="external/dng_sdk" name="android_external_dng_sdk" remote="lunaris" />
   <remove-project name="platform/external/libjpeg-turbo" />
   <project path="external/libjpeg-turbo" name="android_external_libjpeg-turbo" remote="lunaris" />
+  <remove-project name="platform/external/libchrome-gestures" />
+  <project path="external/libchrome-gestures" name="android_external_libchrome-gestures" remote="lunaris" />
   <remove-project name="platform/external/lz4" />
   <project path="external/lz4" name="android_external_lz4" remote="lunaris" />
   <remove-project name="platform/external/pthreadpool" />
