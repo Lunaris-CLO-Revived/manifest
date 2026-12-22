@@ -117,4 +117,5 @@
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="lunaris" />
   <remove-project name="platform/packages/modules/ImsStack" />
   <project path="packages/modules/ImsStack" name="android_packages_modules_ImsStack" remote="lunaris" />
+  <project path="packages/modules/AviumPopUpView" name="android_packages_modules_AviumPopUpView" remote="lunaris" revision="avium-17.2" />
 </manifest>
