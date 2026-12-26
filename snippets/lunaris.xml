@@ -113,6 +113,7 @@
   <project path="vendor/google/overlays/ThemeIcons" name="vendor_google_overlays_ThemeIcons" remote="lunaris-aosp" />
   <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="lunaris" />
   <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="lunaris" />
+  <project path="packages/apps/LunarisFiles" name="android_packages_apps_LunarisFiles" remote="lunaris" />
   <remove-project name="platform/packages/modules/adb" />
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="lunaris" />
   <remove-project name="platform/packages/modules/ImsStack" />
