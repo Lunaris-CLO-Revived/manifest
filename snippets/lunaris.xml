@@ -59,7 +59,6 @@
 
   <!-- Lunaris-AOSP features, SDKs, applications, and vendor additions -->
   <project path="axion-sdk" name="axion-sdk" remote="lunaris" />
-  <project path="lineage-sdk" name="lineage-sdk" remote="lunaris" />
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="lunaris" />
   <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lunaris" />
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="lunaris-aosp" />
@@ -98,8 +97,6 @@
   <project path="packages/apps/Messaging" name="android_packages_apps_Messaging" remote="lunaris" />
   <remove-project name="platform/packages/apps/SettingsIntelligence" />
   <project path="packages/apps/SettingsIntelligence" name="android_packages_apps_SettingsIntelligence" remote="lunaris" />
-  <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="lunaris-aosp" />
-  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="lunaris" />
   <remove-project name="platform/packages/inputmethods/LatinIME" />
   <project path="packages/inputmethods/LatinIME" name="android_packages_inputmethods_LatinIME" remote="lunaris" />
   <project path="packages/services/AxQuickLook" name="packages_services_AxQuickLook" remote="lunaris-aosp" />
